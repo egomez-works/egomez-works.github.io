@@ -1,78 +1,201 @@
 {
   "nav": {
-    "home": { "en": "Home", "es": "Inicio" },
-    "cv": { "en": "CV", "es": "CV" },
-    "projects": { "en": "Projects", "es": "Proyectos" },
-    "contact": { "en": "Contact", "es": "Contacto" },
-    "menuLabel": { "en": "Toggle navigation menu", "es": "Abrir o cerrar menú" },
-    "themeToggle": { "en": "Toggle light or dark mode", "es": "Cambiar entre modo claro y oscuro" },
-    "languageToggle": { "en": "ES", "es": "EN" }
+    "home": {
+      "en": "Home",
+      "es": "Inicio"
+    },
+    "cv": {
+      "en": "CV",
+      "es": "CV"
+    },
+    "projects": {
+      "en": "Projects",
+      "es": "Proyectos"
+    },
+    "contact": {
+      "en": "Contact",
+      "es": "Contacto"
+    },
+    "menuLabel": {
+      "en": "Toggle navigation menu",
+      "es": "Abrir o cerrar menú"
+    },
+    "themeToggle": {
+      "en": "Toggle light or dark mode",
+      "es": "Cambiar entre modo claro y oscuro"
+    },
+    "languageToggle": {
+      "en": "ES",
+      "es": "EN"
+    }
   },
   "home": {
-    "viewCv": { "en": "View CV", "es": "Ver CV" },
-    "viewProjects": { "en": "Explore Projects", "es": "Explorar Proyectos" },
-    "getInTouch": { "en": "Contact", "es": "Contacto" },
-    "featuredProjectsTitle": { "en": "Selected Projects", "es": "Proyectos Destacados" },
+    "viewCv": {
+      "en": "View CV",
+      "es": "Ver CV"
+    },
+    "viewProjects": {
+      "en": "Explore Projects",
+      "es": "Explorar Proyectos"
+    },
+    "getInTouch": {
+      "en": "Contact",
+      "es": "Contacto"
+    },
+    "featuredProjectsTitle": {
+      "en": "Selected Projects",
+      "es": "Proyectos Destacados"
+    },
     "featuredProjectsSubtitle": {
       "en": "Systems and tools built with a focus on speed, clarity, and reliability.",
       "es": "Sistemas y herramientas construidos con enfoque en velocidad, claridad y confiabilidad."
     },
-    "allProjectsLink": { "en": "View all projects", "es": "Ver todos los proyectos" },
-    "coreSkillsTitle": { "en": "Core Capabilities", "es": "Capacidades Clave" },
+    "allProjectsLink": {
+      "en": "View all projects",
+      "es": "Ver todos los proyectos"
+    },
+    "coreSkillsTitle": {
+      "en": "Core Capabilities",
+      "es": "Capacidades Clave"
+    },
     "coreSkillsSubtitle": {
       "en": "Technologies and practices applied across recent production work.",
       "es": "Tecnologías y prácticas aplicadas en proyectos recientes en producción."
     },
-    "fullCvLink": { "en": "Full experience & CV", "es": "Experiencia completa y CV" }
+    "fullCvLink": {
+      "en": "Full experience & CV",
+      "es": "Experiencia completa y CV"
+    }
   },
   "cv": {
-    "title": { "en": "Curriculum Vitae", "es": "Currículum Vitae" },
+    "title": {
+      "en": "Curriculum Vitae",
+      "es": "Currículum Vitae"
+    },
     "subtitle": {
       "en": "Professional experience, technical skills, education, and machine-readable exports.",
       "es": "Experiencia profesional, habilidades técnicas, educación y versiones legibles por máquina."
     },
-    "printPdf": { "en": "Print / Save PDF", "es": "Imprimir / Guardar PDF" },
-    "downloadMd": { "en": "Download Markdown", "es": "Descargar Markdown" },
-    "experienceTitle": { "en": "Experience", "es": "Experiencia" },
-    "skillsTitle": { "en": "Technical Skills", "es": "Habilidades Técnicas" },
-    "educationTitle": { "en": "Education", "es": "Educación" },
-    "certificationsTitle": { "en": "Certifications", "es": "Certificaciones" },
-    "languagesTitle": { "en": "Languages", "es": "Idiomas" },
-    "present": { "en": "Present", "es": "Presente" }
+    "printPdf": {
+      "en": "Print / Save PDF",
+      "es": "Imprimir / Guardar PDF"
+    },
+    "downloadMd": {
+      "en": "Download Markdown",
+      "es": "Descargar Markdown"
+    },
+    "experienceTitle": {
+      "en": "Experience",
+      "es": "Experiencia"
+    },
+    "skillsTitle": {
+      "en": "Technical Skills",
+      "es": "Habilidades Técnicas"
+    },
+    "educationTitle": {
+      "en": "Education",
+      "es": "Educación"
+    },
+    "certificationsTitle": {
+      "en": "Certifications",
+      "es": "Certificaciones"
+    },
+    "languagesTitle": {
+      "en": "Languages",
+      "es": "Idiomas"
+    },
+    "present": {
+      "en": "Present",
+      "es": "Presente"
+    }
   },
   "projects": {
-    "title": { "en": "Projects", "es": "Proyectos" },
-    "subtitle": {
-      "en": "A curated catalog of web platforms, developer tools, and backend systems.",
-      "es": "Catálogo seleccionado de plataformas web, herramientas para desarrolladores y sistemas backend."
+    "title": {
+      "en": "Projects",
+      "es": "Proyectos"
     },
-    "featuredBadge": { "en": "Featured", "es": "Destacado" },
-    "impactLabel": { "en": "Impact", "es": "Impacto" },
-    "sourceCode": { "en": "Source", "es": "Código" },
-    "liveDemo": { "en": "Live", "es": "Demo" },
+    "subtitle": {
+      "en": "Selected engineering work across industrial automation, SCADA, predictive maintenance, and applied AI.",
+      "es": "Proyectos seleccionados en automatización industrial, SCADA, mantenimiento predictivo e IA aplicada."
+    },
+    "featuredBadge": {
+      "en": "Featured",
+      "es": "Destacado"
+    },
+    "impactLabel": {
+      "en": "Impact",
+      "es": "Impacto"
+    },
+    "sourceCode": {
+      "en": "Source",
+      "es": "Código"
+    },
+    "liveDemo": {
+      "en": "Live",
+      "es": "Demo"
+    },
     "statusLabels": {
-      "active": { "en": "Active", "es": "Activo" },
-      "maintained": { "en": "Maintained", "es": "Mantenido" },
-      "archived": { "en": "Archived", "es": "Archivado" }
+      "active": {
+        "en": "Active",
+        "es": "Activo"
+      },
+      "maintained": {
+        "en": "Maintained",
+        "es": "Mantenido"
+      },
+      "archived": {
+        "en": "Archived",
+        "es": "Archivado"
+      }
     }
   },
   "contact": {
-    "title": { "en": "Contact", "es": "Contacto" },
+    "title": {
+      "en": "Contact",
+      "es": "Contacto"
+    },
     "subtitle": {
       "en": "Reach out directly or fetch clean, structured files designed for recruiters and AI agents.",
       "es": "Contáctame directamente o accede a los archivos estructurados diseñados para reclutadores y agentes de IA."
     },
-    "directTitle": { "en": "Direct Channels", "es": "Canales Directos" },
-    "emailLabel": { "en": "Email", "es": "Correo" },
-    "copyEmail": { "en": "Copy", "es": "Copiar" },
-    "copied": { "en": "Copied", "es": "Copiado" },
-    "locationLabel": { "en": "Location", "es": "Ubicación" },
-    "availabilityLabel": { "en": "Availability", "es": "Disponibilidad" },
-    "profilesLabel": { "en": "Profiles", "es": "Perfiles" }
+    "directTitle": {
+      "en": "Direct Channels",
+      "es": "Canales Directos"
+    },
+    "emailLabel": {
+      "en": "Email",
+      "es": "Correo"
+    },
+    "copyEmail": {
+      "en": "Copy",
+      "es": "Copiar"
+    },
+    "copied": {
+      "en": "Copied",
+      "es": "Copiado"
+    },
+    "locationLabel": {
+      "en": "Location",
+      "es": "Ubicación"
+    },
+    "availabilityLabel": {
+      "en": "Availability",
+      "es": "Disponibilidad"
+    },
+    "profilesLabel": {
+      "en": "Profiles",
+      "es": "Perfiles"
+    }
   },
   "agents": {
-    "badge": { "en": "Humans & AI Agents", "es": "Humanos y Agentes de IA" },
-    "title": { "en": "Plain-Text & Machine-Readable Exports", "es": "Exportaciones en Texto Plano y para IA" },
+    "badge": {
+      "en": "Humans & AI Agents",
+      "es": "Humanos y Agentes de IA"
+    },
+    "title": {
+      "en": "Plain-Text & Machine-Readable Exports",
+      "es": "Exportaciones en Texto Plano y para IA"
+    },
     "description": {
       "en": "Every page on this site is generated from structured JSON. Use the links below to inspect or download clean Markdown CVs and the llms.txt index.",
       "es": "Cada página de este sitio se genera desde archivos JSON estructurados. Usa los enlaces siguientes para leer o descargar el CV en Markdown limpio y el índice llms.txt."
@@ -89,35 +212,59 @@
       "en": "Complete Spanish CV formatted in clean, ATS- and LLM-friendly Markdown.",
       "es": "CV completo en español en formato Markdown limpio, ideal para ATS y LLMs."
     },
-    "openFile": { "en": "Open", "es": "Abrir" }
+    "openFile": {
+      "en": "Open",
+      "es": "Abrir"
+    }
   },
   "footer": {
     "rights": {
       "en": "Built with Astro & Tailwind CSS from a single JSON source of truth.",
       "es": "Construido con Astro y Tailwind CSS desde una única fuente de verdad en JSON."
     },
-    "machineReadable": { "en": "Machine-readable", "es": "Para agentes IA" },
-    "seasonLabel": { "en": "Season", "es": "Estación" },
+    "machineReadable": {
+      "en": "Machine-readable",
+      "es": "Para agentes IA"
+    },
+    "seasonLabel": {
+      "en": "Season",
+      "es": "Estación"
+    },
     "seasons": {
-      "auto": { "en": "Auto", "es": "Auto" },
-      "winter": { "en": "Winter", "es": "Invierno" },
-      "spring": { "en": "Spring", "es": "Primavera" },
-      "summer": { "en": "Summer", "es": "Verano" },
-      "autumn": { "en": "Autumn", "es": "Otoño" }
+      "auto": {
+        "en": "Auto",
+        "es": "Auto"
+      },
+      "winter": {
+        "en": "Winter",
+        "es": "Invierno"
+      },
+      "spring": {
+        "en": "Spring",
+        "es": "Primavera"
+      },
+      "summer": {
+        "en": "Summer",
+        "es": "Verano"
+      },
+      "autumn": {
+        "en": "Autumn",
+        "es": "Otoño"
+      }
     }
   },
   "meta": {
     "homeDescription": {
-      "en": "Portfolio and executive summary — Senior Full-Stack & AI Systems Engineer.",
-      "es": "Portafolio y resumen ejecutivo — Ingeniero Senior Full-Stack y de Sistemas de IA."
+      "en": "Portfolio and executive summary — Controls & Industrial AI Systems Engineer.",
+      "es": "Portafolio y resumen ejecutivo — Ingeniero de Control y Sistemas de IA Industrial."
     },
     "cvDescription": {
       "en": "Curriculum Vitae, work experience, skills, education, and Markdown CV exports.",
       "es": "Currículum Vitae, experiencia laboral, habilidades, educación y exportación en Markdown."
     },
     "projectsDescription": {
-      "en": "Selected engineering projects across web platforms, backend systems, and AI tooling.",
-      "es": "Proyectos seleccionados en plataformas web, sistemas backend y herramientas de IA."
+      "en": "Selected engineering projects across industrial automation, SCADA, predictive maintenance, and applied AI.",
+      "es": "Proyectos seleccionados en automatización industrial, SCADA, mantenimiento predictivo e IA aplicada."
     },
     "contactDescription": {
       "en": "Contact channels and direct links to cv-en.md, cv-es.md, and llms.txt.",

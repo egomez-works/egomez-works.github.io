@@ -1,36 +1,67 @@
 {
   "categories": [
     {
-      "id": "languages",
+      "id": "industrial-controls",
       "name": {
-        "en": "Languages",
-        "es": "Lenguajes"
+        "en": "Industrial Automation & OT",
+        "es": "Automatización Industrial y OT"
       },
-      "items": ["TypeScript", "JavaScript (ES2024)", "Python", "SQL", "HTML5 / CSS3"]
+      "items": [
+        "Ignition Perspective (v8.3)",
+        "Studio 5000 (PLCs)",
+        "SCADA & HMI Architecture",
+        "Niagara Framework (N4)",
+        "Honeywell INNCOM",
+        "Motors, Drives & Sensors",
+        "WMS / WES Integration"
+      ]
     },
     {
-      "id": "frontend",
+      "id": "software-data",
       "name": {
-        "en": "Frontend & Web Platforms",
-        "es": "Frontend y Plataformas Web"
+        "en": "Software, Databases & Scripting",
+        "es": "Software, Bases de Datos y Scripting"
       },
-      "items": ["Astro", "React", "Next.js", "Tailwind CSS", "Design Systems", "Web Accessibility (WCAG)"]
+      "items": [
+        "Python",
+        "C# / C++ / C",
+        "Java",
+        "SQL Server / MariaDB / MySQL",
+        "PostgreSQL / MongoDB / SQLite",
+        "RESTful APIs / JSON / XML",
+        "Bash / PowerShell / Git",
+        "Linux & Windows"
+      ]
     },
     {
-      "id": "backend-cloud",
+      "id": "industrial-ai",
       "name": {
-        "en": "Backend, Data & Cloud",
-        "es": "Backend, Datos y Cloud"
+        "en": "Industrial AI & Predictive Maintenance",
+        "es": "IA Industrial y Mantenimiento Predictivo"
       },
-      "items": ["Node.js", "FastAPI", "PostgreSQL", "Redis", "Docker", "AWS", "GitHub Actions"]
+      "items": [
+        "Predictive Maintenance (PdM)",
+        "R (Statistical & Matrix Analysis)",
+        "Cosine Similarity & Euclidean Distance",
+        "Quadratic Failure Modeling",
+        "Microsoft Copilot Studio",
+        "Autonomous Drone Auditing"
+      ]
     },
     {
-      "id": "ai-tooling",
+      "id": "leadership-pm",
       "name": {
-        "en": "AI Engineering & Automation",
-        "es": "Ingeniería de IA y Automatización"
+        "en": "Project Management & Delivery",
+        "es": "Gestión de Proyectos y Liderazgo"
       },
-      "items": ["Structured LLM Workflows", "RAG & Retrieval", "Prompt Evaluation", "llms.txt / Agent-Ready Docs", "CLI Automation"]
+      "items": [
+        "SCRUM & Agile",
+        "Risk & Time Analysis",
+        "DOO Validation & Commissioning",
+        "Stakeholder Management",
+        "Executive Reporting & Documentation",
+        "Cross-Functional Technical Training"
+      ]
     }
   ]
 }

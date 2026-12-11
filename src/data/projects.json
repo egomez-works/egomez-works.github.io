@@ -1,13 +1,73 @@
 {
   "items": [
     {
+      "id": "pdm-motor-telemetry",
+      "featured": true,
+      "year": "2025",
+      "status": "active",
+      "category": {
+        "en": "Industrial AI & PdM",
+        "es": "IA Industrial y PdM"
+      },
+      "title": {
+        "en": "Predictive Maintenance & Motor Telemetry Modeling",
+        "es": "Mantenimiento Predictivo y Modelado de Telemetría de Motores"
+      },
+      "summary": {
+        "en": "High-dimensional mathematical modeling for industrial conveyor motors combining Quadratic Roots failure forecasting with R-based Euclidean Distance and Cosine Similarity analytics.",
+        "es": "Modelado matemático de alta dimensión para motores transportadores industriales combinando pronóstico de fallas por raíces cuadráticas con análisis en R mediante Distancia Euclidiana y Similitud del Coseno."
+      },
+      "impact": {
+        "en": "Forecasted equipment breakdowns within a 5-hour window and enabled continuous health monitoring across millions of motor data points, increasing MTBF and reducing unplanned downtime.",
+        "es": "Pronosticó fallas de equipo dentro de una ventana de 5 horas y habilitó el monitoreo continuo de millones de puntos de telemetría, incrementando el MTBF y reduciendo paros no programados."
+      },
+      "technologies": [
+        "R",
+        "Python",
+        "SQL / MariaDB",
+        "Ignition Perspective",
+        "PLC Telemetry"
+      ],
+      "links": {}
+    },
+    {
+      "id": "scada-copilot-integration",
+      "featured": true,
+      "year": "2025",
+      "status": "active",
+      "category": {
+        "en": "SCADA & Applied AI",
+        "es": "SCADA e IA Aplicada"
+      },
+      "title": {
+        "en": "Full-Stack Ignition SCADA & Embedded AI Assistants",
+        "es": "SCADA Full-Stack en Ignition y Asistentes de IA Embebidos"
+      },
+      "summary": {
+        "en": "Unified industrial diagnostic platform built in Ignition Perspective (v8.3) integrating Studio 5000 PLCs, SQL/MariaDB, REST APIs, and Microsoft Copilot Studio agents for mobile and tablet operators.",
+        "es": "Plataforma unificada de diagnóstico industrial en Ignition Perspective (v8.3) integrando PLCs Studio 5000, SQL/MariaDB, APIs REST y agentes de Microsoft Copilot Studio para operadores en móvil y tablet."
+      },
+      "impact": {
+        "en": "Delivered instantaneous AI-assisted troubleshooting and technical documentation directly inside live SCADA views across distribution center operations.",
+        "es": "Habilitó diagnóstico inmediato asistido por IA y consulta de documentación técnica directamente dentro de las vistas SCADA en operación."
+      },
+      "technologies": [
+        "Ignition Perspective",
+        "Studio 5000",
+        "Copilot Studio",
+        "REST APIs",
+        "SQL"
+      ],
+      "links": {}
+    },
+    {
       "id": "agent-ready-portfolio",
       "featured": true,
       "year": "2026",
       "status": "active",
       "category": {
-        "en": "Web Platform",
-        "es": "Plataforma Web"
+        "en": "Web & AI Tooling",
+        "es": "Web y Herramientas IA"
       },
       "title": {
         "en": "Dual-Audience Portfolio & CV Engine",
@@ -21,89 +81,47 @@
         "en": "Zero runtime translation overhead, print-ready CV layout, and direct machine-readable outputs generated automatically on every build.",
         "es": "Cero sobrecarga de traducción en cliente, CV listo para imprimir y salidas legibles por máquina generadas automáticamente en cada compilación."
       },
-      "technologies": ["Astro", "Tailwind CSS", "TypeScript", "Node.js", "GitHub Actions"],
+      "technologies": [
+        "Astro",
+        "Tailwind CSS",
+        "TypeScript",
+        "Node.js",
+        "GitHub Actions"
+      ],
       "links": {
         "repo": "https://github.com/egomez-works/egomez-works.github.io",
         "demo": "https://egomez-works.github.io"
       }
     },
     {
-      "id": "eval-bench",
-      "featured": true,
-      "year": "2025",
-      "status": "active",
-      "category": {
-        "en": "AI Tooling",
-        "es": "Herramientas IA"
-      },
-      "title": {
-        "en": "PromptBench — Regression Testing for LLM Pipelines",
-        "es": "PromptBench — Pruebas de Regresión para Pipelines LLM"
-      },
-      "summary": {
-        "en": "Lightweight CLI and reporting dashboard that runs deterministic rubric checks against structured JSON outputs before deploying prompt or model updates.",
-        "es": "CLI ligero y tablero de reportes que ejecuta validaciones deterministas sobre salidas JSON estructuradas antes de desplegar cambios de prompts o modelos."
-      },
-      "impact": {
-        "en": "Cut schema-breakage regressions in production by 80% and shortened prompt review cycles from days to minutes.",
-        "es": "Redujo en un 80% las regresiones de esquema en producción y acortó los ciclos de revisión de días a minutos."
-      },
-      "technologies": ["TypeScript", "Python", "JSON Schema", "GitHub Actions"],
-      "links": {
-        "repo": "https://github.com/egomez-works"
-      }
-    },
-    {
-      "id": "ledger-sync",
-      "featured": true,
-      "year": "2024",
-      "status": "maintained",
-      "category": {
-        "en": "Distributed Systems",
-        "es": "Sistemas Distribuidos"
-      },
-      "title": {
-        "en": "LedgerSync — Idempotent Webhook Relay",
-        "es": "LedgerSync — Relay Idempotente de Webhooks"
-      },
-      "summary": {
-        "en": "Fault-tolerant event ingestion service with exponential backoff, signature verification, dead-letter inspection, and replay controls.",
-        "es": "Servicio tolerante a fallos para recepción de eventos con reintentos exponenciales, verificación de firmas, inspección de cola de errores y reejecución controlada."
-      },
-      "impact": {
-        "en": "Sustained 99.98% delivery SLA across peak traffic spikes with full auditability for finance operations.",
-        "es": "Mantuvo un SLA de entrega del 99.98% durante picos de tráfico con trazabilidad completa para operaciones financieras."
-      },
-      "technologies": ["Node.js", "PostgreSQL", "Redis", "Docker", "OpenTelemetry"],
-      "links": {
-        "repo": "https://github.com/egomez-works"
-      }
-    },
-    {
-      "id": "quick-tokens",
+      "id": "smart-building-emi-niagara",
       "featured": false,
-      "year": "2023",
-      "status": "maintained",
+      "year": "2021",
+      "status": "archived",
       "category": {
-        "en": "Design Engineering",
-        "es": "Ingeniería de Diseño"
+        "en": "Smart Buildings & OT",
+        "es": "Edificios Inteligentes y OT"
       },
       "title": {
-        "en": "ChromaTokens — Accessible Multi-Theme CSS Generator",
-        "es": "ChromaTokens — Generador CSS Multi-Tema Accesible"
+        "en": "Smart Building Automation, Niagara Logic & EMI Rectification",
+        "es": "Automatización de Edificios, Lógica Niagara y Corrección EMI"
       },
       "summary": {
-        "en": "Utility script that validates WCAG AA contrast pairs across light/dark matrices and emits clean CSS custom properties.",
-        "es": "Utilidad que valida pares de contraste WCAG AA en matrices claro/oscuro y genera variables CSS limpias."
+        "en": "End-to-end INNCOM hospitality systems, custom Java Program Blocks in Niagara Framework, and specialized EMI root-cause diagnostics for major commercial and hospitality sites.",
+        "es": "Sistemas integrales INNCOM para hotelería, Program Blocks en Java dentro de Niagara Framework y diagnóstico especializado de interferencia electromagnética (EMI) en sitios comerciales y hoteleros."
       },
       "impact": {
-        "en": "Adopted across 4 internal web products to standardize accessible theming with zero runtime dependencies.",
-        "es": "Adoptado en 4 productos web internos para estandarizar temas accesibles sin dependencias en tiempo de ejecución."
+        "en": "Resolved systemic high-frequency radio interference failures and reduced operational energy footprints across Hilton, Palace Resorts, Home Depot, and FUNO facilities.",
+        "es": "Resolvió fallas sistémicas por interferencia de radiofrecuencia y redujo el consumo energético operativo en instalaciones de Hilton, Palace Resorts, Home Depot y FUNO."
       },
-      "technologies": ["TypeScript", "CSS Variables", "WCAG", "Vite"],
-      "links": {
-        "repo": "https://github.com/egomez-works"
-      }
+      "technologies": [
+        "Niagara Framework",
+        "Java",
+        "Honeywell INNCOM",
+        "HVAC",
+        "EMI Analysis"
+      ],
+      "links": {}
     }
   ]
 }

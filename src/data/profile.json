@@ -1,57 +1,57 @@
 {
-  "name": "E. Gomez",
+  "name": "Eduardo Gomez",
   "shortName": "egomez",
   "handle": "egomez-works",
   "siteUrl": "https://egomez-works.github.io",
   "role": {
-    "en": "Senior Full-Stack & AI Systems Engineer",
-    "es": "Ingeniero Senior Full-Stack y de Sistemas de IA"
+    "en": "Controls & Industrial AI Systems Engineer",
+    "es": "Ingeniero de Control y Sistemas de IA Industrial"
   },
   "tagline": {
-    "en": "Building resilient web platforms, developer tooling, and pragmatic AI-assisted workflows.",
-    "es": "Construyendo plataformas web resilientes, herramientas para desarrolladores y flujos pragmáticos asistidos por IA."
+    "en": "Bridging industrial automation, SCADA architecture, and applied AI to build reliable, data-driven operations.",
+    "es": "Conectando automatización industrial, arquitectura SCADA e IA aplicada para construir operaciones confiables y basadas en datos."
   },
   "summary": {
-    "en": "Software engineer with 7+ years of experience designing fast, maintainable web applications, scalable backend APIs, and production-grade automation pipelines. Focused on clear architecture, measurable business impact, and software that serves both humans and automated agents cleanly.",
-    "es": "Ingeniero de software con más de 7 años de experiencia diseñando aplicaciones web rápidas y mantenibles, APIs backend escalables y pipelines de automatización en producción. Enfocado en arquitectura clara, impacto medible y software diseñado tanto para humanos como para agentes automatizados."
+    "en": "Controls Engineer with an MBA in Project Management and 9+ years of experience architecting large-scale industrial automation, SCADA (Ignition Perspective), and smart building systems. Specialized in bridging OT and IT through full-stack software development (Python, C#, C++, SQL), predictive maintenance modeling, and applied AI to maximize operational uptime and measurable ROI.",
+    "es": "Ingeniero de Control con MBA en Gestión de Proyectos y más de 9 años de experiencia diseñando sistemas de automatización industrial a gran escala, SCADA (Ignition Perspective) y edificios inteligentes. Especializado en integrar OT e IT mediante desarrollo full-stack (Python, C#, C++, SQL), modelado de mantenimiento predictivo e IA aplicada para maximizar la disponibilidad operativa y el retorno de inversión."
   },
   "location": {
-    "en": "Remote · Americas (UTC-7)",
-    "es": "Remoto · América (UTC-7)"
+    "en": "Colorado, USA · Americas (UTC-7)",
+    "es": "Colorado, EE. UU. · América (UTC-7)"
   },
   "availability": {
     "status": "open",
     "label": {
-      "en": "Open to senior engineering roles & advisory",
-      "es": "Disponible para roles senior y consultoría"
+      "en": "Open to engineering leadership, industrial AI & advisory",
+      "es": "Abierto a liderazgo técnico, IA industrial y consultoría"
     }
   },
   "contact": {
-    "email": "hello@egomez-works.example",
+    "email": "e.gomez.w@gmail.com",
     "github": "https://github.com/egomez-works",
-    "linkedin": "https://linkedin.com/in/egomez-works",
+    "linkedin": "https://www.linkedin.com/in/eduardo-gomez-waldo/",
     "website": "https://egomez-works.github.io"
   },
   "highlights": [
     {
-      "value": "7+",
+      "value": "9+",
       "label": {
-        "en": "Years building production systems",
-        "es": "Años creando sistemas en producción"
+        "en": "Years in industrial automation & controls",
+        "es": "Años en automatización industrial y control"
       }
     },
     {
-      "value": "20+",
+      "value": "OT + AI",
       "label": {
-        "en": "Shipped web & platform releases",
-        "es": "Lanzamientos web y de plataforma"
+        "en": "SCADA, PLCs, PdM & applied AI systems",
+        "es": "SCADA, PLCs, PdM y sistemas de IA aplicada"
       }
     },
     {
       "value": "EN / ES",
       "label": {
-        "en": "Bilingual technical leadership",
-        "es": "Liderazgo técnico bilingüe"
+        "en": "Bilingual engineering & MBA leadership",
+        "es": "Ingeniería bilingüe y liderazgo MBA"
       }
     }
   ]
