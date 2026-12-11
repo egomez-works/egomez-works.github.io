@@ -1,0 +1,148 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import AgentLinksCard from '../components/AgentLinksCard.astro';
+import { profile, projects, skills, ui } from '../lib/data';
+import { localizeRoute, t } from '../lib/i18n';
+import type { Locale } from '../types/portfolio';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const featuredProjects = projects.items.filter((item) => item.featured).slice(0, 3);
+---
+
+<BaseLayout
+  locale={locale}
+  title={profile.name}
+  description={t(ui.meta.homeDescription, locale)}
+  route="/"
+>
+  <div class="space-y-16">
+    <!-- Hero / Executive Summary -->
+    <section class="space-y-6">
+      <div class="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-3 py-1 text-xs text-text-muted">
+        <span class="h-2 w-2 rounded-full bg-accent" aria-hidden="true"></span>
+        <span>{t(profile.availability.label, locale)}</span>
+      </div>
+
+      <div class="space-y-3">
+        <h1 class="text-3xl font-bold tracking-tight text-text sm:text-4xl">
+          {profile.name}
+        </h1>
+        <p class="text-lg font-medium text-accent sm:text-xl">
+          {t(profile.role, locale)}
+        </p>
+        <p class="max-w-2xl text-base leading-relaxed text-text-muted">
+          {t(profile.tagline, locale)}
+        </p>
+      </div>
+
+      <p class="max-w-3xl text-sm leading-7 text-text-muted sm:text-[15px]">
+        {t(profile.summary, locale)}
+      </p>
+
+      <div class="flex flex-wrap items-center gap-3 pt-1">
+        <a
+          href={localizeRoute('/cv', locale)}
+          class="inline-flex items-center justify-center rounded-lg bg-accent px-4 py-2 text-sm font-medium text-accent-foreground transition-colors hover:bg-accent-hover"
+        >
+          {t(ui.home.viewCv, locale)}
+        </a>
+        <a
+          href={localizeRoute('/projects', locale)}
+          class="inline-flex items-center justify-center rounded-lg border border-border bg-surface px-4 py-2 text-sm font-medium text-text transition-colors hover:border-border-strong hover:bg-bg-subtle"
+        >
+          {t(ui.home.viewProjects, locale)}
+        </a>
+        <a
+          href={localizeRoute('/contact', locale)}
+          class="inline-flex items-center justify-center rounded-lg px-3 py-2 text-sm font-medium text-text-muted transition-colors hover:text-accent"
+        >
+          {t(ui.home.getInTouch, locale)} →
+        </a>
+      </div>
+
+      {
+        profile.highlights.length > 0 && (
+          <dl class="grid grid-cols-1 gap-3 pt-4 sm:grid-cols-3">
+            {profile.highlights.map((metric) => (
+              <div class="rounded-xl border border-border bg-surface p-4">
+                <dt class="text-xs text-text-muted">{t(metric.label, locale)}</dt>
+                <dd class="mt-1 font-mono text-xl font-semibold tracking-tight text-text">
+                  {metric.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        )
+      }
+    </section>
+
+    <!-- Selected Projects -->
+    <section class="space-y-6">
+      <div class="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
+        <div>
+          <h2 class="text-xl font-semibold tracking-tight text-text">
+            {t(ui.home.featuredProjectsTitle, locale)}
+          </h2>
+          <p class="mt-1 text-sm text-text-muted">
+            {t(ui.home.featuredProjectsSubtitle, locale)}
+          </p>
+        </div>
+        <a
+          href={localizeRoute('/projects', locale)}
+          class="text-sm font-medium text-accent hover:underline"
+        >
+          {t(ui.home.allProjectsLink, locale)} →
+        </a>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2">
+        {featuredProjects.map((project) => <ProjectCard project={project} locale={locale} />)}
+      </div>
+    </section>
+
+    <!-- Core Skills Snapshot -->
+    <section class="space-y-6">
+      <div class="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
+        <div>
+          <h2 class="text-xl font-semibold tracking-tight text-text">
+            {t(ui.home.coreSkillsTitle, locale)}
+          </h2>
+          <p class="mt-1 text-sm text-text-muted">
+            {t(ui.home.coreSkillsSubtitle, locale)}
+          </p>
+        </div>
+        <a
+          href={localizeRoute('/cv', locale)}
+          class="text-sm font-medium text-accent hover:underline"
+        >
+          {t(ui.home.fullCvLink, locale)} →
+        </a>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2">
+        {
+          skills.categories.map((category) => (
+            <div class="rounded-xl border border-border bg-surface p-5">
+              <h3 class="text-sm font-semibold text-text">{t(category.name, locale)}</h3>
+              <ul class="mt-3 flex flex-wrap gap-1.5">
+                {category.items.map((item) => (
+                  <li class="rounded-md bg-bg-subtle px-2.5 py-1 font-mono text-xs text-text-muted">
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <!-- Agent & Markdown Resources -->
+    <AgentLinksCard locale={locale} compact />
+  </div>
+</BaseLayout>

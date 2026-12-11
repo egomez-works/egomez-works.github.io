@@ -1,0 +1,141 @@
+---
+import '../styles/global.css';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import SeasonalAmbience from '../components/SeasonalAmbience.astro';
+import { profile } from '../lib/data';
+import { localizeRoute } from '../lib/i18n';
+import type { Locale } from '../types/portfolio';
+
+interface Props {
+  locale: Locale;
+  title: string;
+  description: string;
+  route: string;
+}
+
+const { locale, title, description, route } = Astro.props;
+const baseUrl = profile.siteUrl.replace(/\/+$/, '');
+const canonicalUrl = `${baseUrl}${localizeRoute(route, locale)}`;
+const enUrl = `${baseUrl}${localizeRoute(route, 'en')}`;
+const esUrl = `${baseUrl}${localizeRoute(route, 'es')}`;
+const fullTitle = title === profile.name ? `${profile.name} — Portfolio & CV` : `${title} · ${profile.name}`;
+---
+
+<!doctype html>
+<html lang={locale} data-theme="light" data-season="winter">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="alternate" hreflang="en" href={enUrl} />
+    <link rel="alternate" hreflang="es" href={esUrl} />
+    <link rel="alternate" hreflang="x-default" href={enUrl} />
+    <link rel="alternate" type="text/markdown" href="/cv-en.md" title="CV in English (Markdown)" />
+    <link rel="alternate" type="text/markdown" href="/cv-es.md" title="CV en Español (Markdown)" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+
+    <!-- Anti-FOUC bootstrap: resolves light/dark mode and current season before first paint -->
+    <script is:inline>
+      (function () {
+        var VALID_THEMES = ['light', 'dark'];
+        var VALID_SEASONS = ['winter', 'spring', 'summer', 'autumn'];
+
+        function detectSeason(date) {
+          var month = date.getMonth() + 1;
+          var day = date.getDate();
+          var md = month * 100 + day;
+          if (md >= 320 && md <= 620) return 'spring';
+          if (md >= 621 && md <= 921) return 'summer';
+          if (md >= 922 && md <= 1220) return 'autumn';
+          return 'winter';
+        }
+
+        function getSystemTheme() {
+          return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+            ? 'dark'
+            : 'light';
+        }
+
+        function readStorage(key) {
+          try {
+            return window.localStorage.getItem(key);
+          } catch (_) {
+            return null;
+          }
+        }
+
+        function writeStorage(key, value) {
+          try {
+            if (value === null) {
+              window.localStorage.removeItem(key);
+            } else {
+              window.localStorage.setItem(key, value);
+            }
+          } catch (_) {
+            // Ignore storage errors in restricted browsing contexts
+          }
+        }
+
+        var savedTheme = readStorage('theme');
+        var activeTheme = VALID_THEMES.indexOf(savedTheme) !== -1 ? savedTheme : getSystemTheme();
+
+        var savedSeason = readStorage('season');
+        var activeSeason =
+          VALID_SEASONS.indexOf(savedSeason) !== -1 ? savedSeason : detectSeason(new Date());
+
+        var root = document.documentElement;
+        root.dataset.theme = activeTheme;
+        root.dataset.season = activeSeason;
+
+        window.__portfolioTheme = {
+          detectSeason: function () {
+            return detectSeason(new Date());
+          },
+          getSeasonPreference: function () {
+            var stored = readStorage('season');
+            return VALID_SEASONS.indexOf(stored) !== -1 ? stored : 'auto';
+          },
+          setTheme: function (nextTheme) {
+            if (VALID_THEMES.indexOf(nextTheme) === -1) return;
+            root.dataset.theme = nextTheme;
+            writeStorage('theme', nextTheme);
+          },
+          toggleTheme: function () {
+            var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+            root.dataset.theme = next;
+            writeStorage('theme', next);
+            return next;
+          },
+          setSeason: function (preference) {
+            if (preference === 'auto') {
+              writeStorage('season', null);
+              root.dataset.season = detectSeason(new Date());
+            } else if (VALID_SEASONS.indexOf(preference) !== -1) {
+              writeStorage('season', preference);
+              root.dataset.season = preference;
+            }
+            return root.dataset.season;
+          },
+        };
+      })();
+    </script>
+  </head>
+  <body class="relative flex min-h-dvh flex-col bg-bg text-text selection:bg-accent-soft selection:text-accent">
+    <SeasonalAmbience />
+    <Navbar locale={locale} currentRoute={route} />
+    <main class="relative z-10 mx-auto w-full max-w-4xl flex-1 px-5 py-10 sm:px-8 sm:py-14">
+      <slot />
+    </main>
+    <Footer locale={locale} />
+  </body>
+</html>

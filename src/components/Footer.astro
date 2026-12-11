@@ -1,0 +1,63 @@
+---
+import { profile, ui } from '../lib/data';
+import { t } from '../lib/i18n';
+import type { Locale } from '../types/portfolio';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const currentYear = new Date().getFullYear();
+
+const seasonOptions = [
+  { value: 'auto', label: t(ui.footer.seasons.auto, locale) },
+  { value: 'winter', label: t(ui.footer.seasons.winter, locale) },
+  { value: 'spring', label: t(ui.footer.seasons.spring, locale) },
+  { value: 'summer', label: t(ui.footer.seasons.summer, locale) },
+  { value: 'autumn', label: t(ui.footer.seasons.autumn, locale) },
+];
+---
+
+<footer class="relative z-10 border-t border-border bg-surface/60">
+  <div class="mx-auto flex max-w-4xl flex-col gap-5 px-5 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-8">
+    <div class="space-y-1.5 text-xs text-text-muted">
+      <p class="font-medium text-text">
+        © {currentYear} {profile.name}
+      </p>
+      <p>{t(ui.footer.rights, locale)}</p>
+      <div class="flex flex-wrap items-center gap-x-3 gap-y-1 pt-1 font-mono text-[11px]">
+        <span class="text-text-muted/80">{t(ui.footer.machineReadable, locale)}:</span>
+        <a href="/llms.txt" class="text-accent hover:underline">llms.txt</a>
+        <a href="/cv-en.md" class="text-accent hover:underline">cv-en.md</a>
+        <a href="/cv-es.md" class="text-accent hover:underline">cv-es.md</a>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-2 self-start sm:self-center">
+      <label for="season-select" class="flex items-center gap-1.5 text-xs text-text-muted">
+        <span class="h-2 w-2 rounded-full bg-accent" aria-hidden="true"></span>
+        <span>{t(ui.footer.seasonLabel, locale)}</span>
+      </label>
+      <select
+        id="season-select"
+        aria-label={t(ui.footer.seasonLabel, locale)}
+        class="cursor-pointer rounded-md border border-border bg-surface px-2.5 py-1 text-xs font-medium text-text transition-colors hover:border-border-strong focus:border-accent"
+      >
+        {seasonOptions.map((opt) => <option value={opt.value}>{opt.label}</option>)}
+      </select>
+    </div>
+  </div>
+</footer>
+
+<script is:inline>
+  (function () {
+    var select = document.getElementById('season-select');
+    if (!select || !window.__portfolioTheme) return;
+
+    select.value = window.__portfolioTheme.getSeasonPreference();
+    select.addEventListener('change', function () {
+      window.__portfolioTheme.setSeason(select.value);
+    });
+  })();
+</script>

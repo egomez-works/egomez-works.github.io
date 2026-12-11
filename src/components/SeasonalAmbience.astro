@@ -1,0 +1,159 @@
+---
+/*
+ * Subtle, non-intrusive seasonal ambient layer.
+ * Uses pure CSS animations with a small fixed set of particles and disables completely
+ * when the user prefers reduced motion or prints the page.
+ */
+const particles = [
+  { left: '6%', delay: '-2s', duration: '19s', size: '6px', drift: '18px' },
+  { left: '14%', delay: '-9s', duration: '24s', size: '5px', drift: '-16px' },
+  { left: '23%', delay: '-4s', duration: '21s', size: '7px', drift: '22px' },
+  { left: '34%', delay: '-13s', duration: '26s', size: '5px', drift: '-20px' },
+  { left: '46%', delay: '-7s', duration: '22s', size: '6px', drift: '14px' },
+  { left: '57%', delay: '-15s', duration: '25s', size: '5px', drift: '-18px' },
+  { left: '68%', delay: '-3s', duration: '20s', size: '7px', drift: '20px' },
+  { left: '78%', delay: '-11s', duration: '23s', size: '5px', drift: '-14px' },
+  { left: '87%', delay: '-6s', duration: '18s', size: '6px', drift: '16px' },
+  { left: '94%', delay: '-14s', duration: '27s', size: '5px', drift: '-12px' },
+];
+---
+
+<div class="seasonal-ambience pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden="true">
+  {
+    particles.map((p, idx) => (
+      <span
+        class:list={['ambient-particle', idx % 2 === 1 && 'ambient-particle--alt']}
+        style={`--p-left:${p.left};--p-delay:${p.delay};--p-duration:${p.duration};--p-size:${p.size};--p-drift:${p.drift};`}
+      />
+    ))
+  }
+</div>
+
+<style>
+  .ambient-particle {
+    position: absolute;
+    top: -16px;
+    left: var(--p-left);
+    width: var(--p-size);
+    height: var(--p-size);
+    opacity: 0;
+    background-color: var(--ambient-primary);
+    will-change: transform, opacity;
+  }
+
+  .ambient-particle--alt {
+    background-color: var(--ambient-secondary);
+  }
+
+  /* Winter: soft round snowflakes falling slowly */
+  :global(html[data-season='winter']) .ambient-particle {
+    border-radius: 9999px;
+    filter: blur(0.4px);
+    animation: seasonal-fall var(--p-duration) linear var(--p-delay) infinite;
+  }
+
+  /* Spring: delicate elongated drifting petals */
+  :global(html[data-season='spring']) .ambient-particle {
+    width: calc(var(--p-size) * 1.35);
+    height: calc(var(--p-size) * 0.85);
+    border-radius: 80% 20% 80% 20%;
+    animation: seasonal-drift var(--p-duration) ease-in-out var(--p-delay) infinite;
+  }
+
+  /* Summer: gentle rising warm motes / subtle fireflies */
+  :global(html[data-season='summer']) .ambient-particle {
+    top: auto;
+    bottom: -16px;
+    border-radius: 9999px;
+    filter: blur(0.8px);
+    animation: seasonal-float var(--p-duration) ease-in-out var(--p-delay) infinite;
+  }
+
+  /* Autumn: quiet tumbling geometric leaves */
+  :global(html[data-season='autumn']) .ambient-particle {
+    width: calc(var(--p-size) * 1.4);
+    height: calc(var(--p-size) * 0.9);
+    border-radius: 75% 10% 75% 10%;
+    animation: seasonal-tumble var(--p-duration) linear var(--p-delay) infinite;
+  }
+
+  @keyframes seasonal-fall {
+    0% {
+      transform: translate3d(0, -10px, 0);
+      opacity: 0;
+    }
+    10% {
+      opacity: 0.28;
+    }
+    85% {
+      opacity: 0.22;
+    }
+    100% {
+      transform: translate3d(var(--p-drift), 104vh, 0);
+      opacity: 0;
+    }
+  }
+
+  @keyframes seasonal-drift {
+    0% {
+      transform: translate3d(0, -10px, 0) rotate(0deg);
+      opacity: 0;
+    }
+    12% {
+      opacity: 0.26;
+    }
+    50% {
+      transform: translate3d(var(--p-drift), 52vh, 0) rotate(120deg);
+      opacity: 0.2;
+    }
+    88% {
+      opacity: 0.2;
+    }
+    100% {
+      transform: translate3d(calc(var(--p-drift) * -0.5), 104vh, 0) rotate(240deg);
+      opacity: 0;
+    }
+  }
+
+  @keyframes seasonal-float {
+    0% {
+      transform: translate3d(0, 10px, 0) scale(0.8);
+      opacity: 0;
+    }
+    20% {
+      opacity: 0.24;
+    }
+    55% {
+      transform: translate3d(var(--p-drift), -54vh, 0) scale(1.1);
+      opacity: 0.16;
+    }
+    85% {
+      opacity: 0.22;
+    }
+    100% {
+      transform: translate3d(calc(var(--p-drift) * -0.4), -104vh, 0) scale(0.85);
+      opacity: 0;
+    }
+  }
+
+  @keyframes seasonal-tumble {
+    0% {
+      transform: translate3d(0, -12px, 0) rotate(0deg);
+      opacity: 0;
+    }
+    12% {
+      opacity: 0.25;
+    }
+    50% {
+      transform: translate3d(var(--p-drift), 52vh, 0) rotate(180deg);
+      opacity: 0.22;
+    }
+    88% {
+      opacity: 0.18;
+    }
+    100% {
+      transform: translate3d(calc(var(--p-drift) * 0.4), 104vh, 0) rotate(360deg);
+      opacity: 0;
+    }
+  }
+</style>

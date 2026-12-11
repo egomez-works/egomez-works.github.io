@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import { projects, ui } from '../lib/data';
+import { t } from '../lib/i18n';
+import type { Locale } from '../types/portfolio';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(ui.projects.title, locale)}
+  description={t(ui.meta.projectsDescription, locale)}
+  route="/projects"
+>
+  <div class="space-y-10">
+    <section class="space-y-2 border-b border-border pb-6">
+      <h1 class="text-3xl font-bold tracking-tight text-text">
+        {t(ui.projects.title, locale)}
+      </h1>
+      <p class="max-w-2xl text-sm leading-relaxed text-text-muted">
+        {t(ui.projects.subtitle, locale)}
+      </p>
+    </section>
+
+    <section class="grid gap-5 sm:grid-cols-2">
+      {projects.items.map((project) => <ProjectCard project={project} locale={locale} />)}
+    </section>
+  </div>
+</BaseLayout>

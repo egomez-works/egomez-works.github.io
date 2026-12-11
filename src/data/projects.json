@@ -1,0 +1,109 @@
+{
+  "items": [
+    {
+      "id": "agent-ready-portfolio",
+      "featured": true,
+      "year": "2026",
+      "status": "active",
+      "category": {
+        "en": "Web Platform",
+        "es": "Plataforma Web"
+      },
+      "title": {
+        "en": "Dual-Audience Portfolio & CV Engine",
+        "es": "Motor de Portafolio y CV para Humanos y Agentes"
+      },
+      "summary": {
+        "en": "Single-source JSON portfolio compiled with Astro and Tailwind CSS into bilingual web pages, clean Markdown CVs, and an llms.txt index with seasonal theming.",
+        "es": "Portafolio basado en JSON como única fuente de verdad, compilado con Astro y Tailwind CSS en páginas bilingües, CVs en Markdown y un índice llms.txt con temas por estación."
+      },
+      "impact": {
+        "en": "Zero runtime translation overhead, print-ready CV layout, and direct machine-readable outputs generated automatically on every build.",
+        "es": "Cero sobrecarga de traducción en cliente, CV listo para imprimir y salidas legibles por máquina generadas automáticamente en cada compilación."
+      },
+      "technologies": ["Astro", "Tailwind CSS", "TypeScript", "Node.js", "GitHub Actions"],
+      "links": {
+        "repo": "https://github.com/egomez-works/egomez-works.github.io",
+        "demo": "https://egomez-works.github.io"
+      }
+    },
+    {
+      "id": "eval-bench",
+      "featured": true,
+      "year": "2025",
+      "status": "active",
+      "category": {
+        "en": "AI Tooling",
+        "es": "Herramientas IA"
+      },
+      "title": {
+        "en": "PromptBench — Regression Testing for LLM Pipelines",
+        "es": "PromptBench — Pruebas de Regresión para Pipelines LLM"
+      },
+      "summary": {
+        "en": "Lightweight CLI and reporting dashboard that runs deterministic rubric checks against structured JSON outputs before deploying prompt or model updates.",
+        "es": "CLI ligero y tablero de reportes que ejecuta validaciones deterministas sobre salidas JSON estructuradas antes de desplegar cambios de prompts o modelos."
+      },
+      "impact": {
+        "en": "Cut schema-breakage regressions in production by 80% and shortened prompt review cycles from days to minutes.",
+        "es": "Redujo en un 80% las regresiones de esquema en producción y acortó los ciclos de revisión de días a minutos."
+      },
+      "technologies": ["TypeScript", "Python", "JSON Schema", "GitHub Actions"],
+      "links": {
+        "repo": "https://github.com/egomez-works"
+      }
+    },
+    {
+      "id": "ledger-sync",
+      "featured": true,
+      "year": "2024",
+      "status": "maintained",
+      "category": {
+        "en": "Distributed Systems",
+        "es": "Sistemas Distribuidos"
+      },
+      "title": {
+        "en": "LedgerSync — Idempotent Webhook Relay",
+        "es": "LedgerSync — Relay Idempotente de Webhooks"
+      },
+      "summary": {
+        "en": "Fault-tolerant event ingestion service with exponential backoff, signature verification, dead-letter inspection, and replay controls.",
+        "es": "Servicio tolerante a fallos para recepción de eventos con reintentos exponenciales, verificación de firmas, inspección de cola de errores y reejecución controlada."
+      },
+      "impact": {
+        "en": "Sustained 99.98% delivery SLA across peak traffic spikes with full auditability for finance operations.",
+        "es": "Mantuvo un SLA de entrega del 99.98% durante picos de tráfico con trazabilidad completa para operaciones financieras."
+      },
+      "technologies": ["Node.js", "PostgreSQL", "Redis", "Docker", "OpenTelemetry"],
+      "links": {
+        "repo": "https://github.com/egomez-works"
+      }
+    },
+    {
+      "id": "quick-tokens",
+      "featured": false,
+      "year": "2023",
+      "status": "maintained",
+      "category": {
+        "en": "Design Engineering",
+        "es": "Ingeniería de Diseño"
+      },
+      "title": {
+        "en": "ChromaTokens — Accessible Multi-Theme CSS Generator",
+        "es": "ChromaTokens — Generador CSS Multi-Tema Accesible"
+      },
+      "summary": {
+        "en": "Utility script that validates WCAG AA contrast pairs across light/dark matrices and emits clean CSS custom properties.",
+        "es": "Utilidad que valida pares de contraste WCAG AA en matrices claro/oscuro y genera variables CSS limpias."
+      },
+      "impact": {
+        "en": "Adopted across 4 internal web products to standardize accessible theming with zero runtime dependencies.",
+        "es": "Adoptado en 4 productos web internos para estandarizar temas accesibles sin dependencias en tiempo de ejecución."
+      },
+      "technologies": ["TypeScript", "CSS Variables", "WCAG", "Vite"],
+      "links": {
+        "repo": "https://github.com/egomez-works"
+      }
+    }
+  ]
+}

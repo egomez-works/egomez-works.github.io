@@ -1,0 +1,58 @@
+{
+  "name": "E. Gomez",
+  "shortName": "egomez",
+  "handle": "egomez-works",
+  "siteUrl": "https://egomez-works.github.io",
+  "role": {
+    "en": "Senior Full-Stack & AI Systems Engineer",
+    "es": "Ingeniero Senior Full-Stack y de Sistemas de IA"
+  },
+  "tagline": {
+    "en": "Building resilient web platforms, developer tooling, and pragmatic AI-assisted workflows.",
+    "es": "Construyendo plataformas web resilientes, herramientas para desarrolladores y flujos pragmáticos asistidos por IA."
+  },
+  "summary": {
+    "en": "Software engineer with 7+ years of experience designing fast, maintainable web applications, scalable backend APIs, and production-grade automation pipelines. Focused on clear architecture, measurable business impact, and software that serves both humans and automated agents cleanly.",
+    "es": "Ingeniero de software con más de 7 años de experiencia diseñando aplicaciones web rápidas y mantenibles, APIs backend escalables y pipelines de automatización en producción. Enfocado en arquitectura clara, impacto medible y software diseñado tanto para humanos como para agentes automatizados."
+  },
+  "location": {
+    "en": "Remote · Americas (UTC-7)",
+    "es": "Remoto · América (UTC-7)"
+  },
+  "availability": {
+    "status": "open",
+    "label": {
+      "en": "Open to senior engineering roles & advisory",
+      "es": "Disponible para roles senior y consultoría"
+    }
+  },
+  "contact": {
+    "email": "hello@egomez-works.example",
+    "github": "https://github.com/egomez-works",
+    "linkedin": "https://linkedin.com/in/egomez-works",
+    "website": "https://egomez-works.github.io"
+  },
+  "highlights": [
+    {
+      "value": "7+",
+      "label": {
+        "en": "Years building production systems",
+        "es": "Años creando sistemas en producción"
+      }
+    },
+    {
+      "value": "20+",
+      "label": {
+        "en": "Shipped web & platform releases",
+        "es": "Lanzamientos web y de plataforma"
+      }
+    },
+    {
+      "value": "EN / ES",
+      "label": {
+        "en": "Bilingual technical leadership",
+        "es": "Liderazgo técnico bilingüe"
+      }
+    }
+  ]
+}

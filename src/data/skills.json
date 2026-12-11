@@ -1,0 +1,36 @@
+{
+  "categories": [
+    {
+      "id": "languages",
+      "name": {
+        "en": "Languages",
+        "es": "Lenguajes"
+      },
+      "items": ["TypeScript", "JavaScript (ES2024)", "Python", "SQL", "HTML5 / CSS3"]
+    },
+    {
+      "id": "frontend",
+      "name": {
+        "en": "Frontend & Web Platforms",
+        "es": "Frontend y Plataformas Web"
+      },
+      "items": ["Astro", "React", "Next.js", "Tailwind CSS", "Design Systems", "Web Accessibility (WCAG)"]
+    },
+    {
+      "id": "backend-cloud",
+      "name": {
+        "en": "Backend, Data & Cloud",
+        "es": "Backend, Datos y Cloud"
+      },
+      "items": ["Node.js", "FastAPI", "PostgreSQL", "Redis", "Docker", "AWS", "GitHub Actions"]
+    },
+    {
+      "id": "ai-tooling",
+      "name": {
+        "en": "AI Engineering & Automation",
+        "es": "Ingeniería de IA y Automatización"
+      },
+      "items": ["Structured LLM Workflows", "RAG & Retrieval", "Prompt Evaluation", "llms.txt / Agent-Ready Docs", "CLI Automation"]
+    }
+  ]
+}

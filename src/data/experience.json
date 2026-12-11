@@ -1,0 +1,152 @@
+{
+  "work": [
+    {
+      "id": "northstar-cloud",
+      "company": "Northstar Cloud Systems",
+      "companyUrl": "https://example.com/northstar",
+      "role": {
+        "en": "Staff Software Engineer",
+        "es": "Ingeniero de Software Staff"
+      },
+      "location": {
+        "en": "Remote",
+        "es": "Remoto"
+      },
+      "startDate": "2023-03",
+      "endDate": null,
+      "summary": {
+        "en": "Leading web platform architecture, design-system engineering, and internal AI automation tooling across three product squads.",
+        "es": "Liderando la arquitectura de plataforma web, ingeniería del sistema de diseño y herramientas internas de automatización con IA para tres equipos de producto."
+      },
+      "highlights": {
+        "en": [
+          "Migrated customer-facing analytics portals to a static-first island architecture, cutting p75 Largest Contentful Paint by 44%.",
+          "Designed a structured evaluation harness for LLM-assisted support triage, reducing manual ticket routing time by 38%.",
+          "Established CI/CD preview environments and automated contract checks used daily by 18 engineers."
+        ],
+        "es": [
+          "Migré portales de analítica orientados al cliente a una arquitectura estática con islas, reduciendo el Largest Contentful Paint p75 en un 44%.",
+          "Diseñé un marco estructurado de evaluación para triaje de soporte asistido por LLM, reduciendo el tiempo de asignación manual en un 38%.",
+          "Implementé entornos de vista previa en CI/CD y validaciones automáticas de contrato utilizadas diariamente por 18 ingenieros."
+        ]
+      },
+      "technologies": ["TypeScript", "Astro", "React", "Node.js", "PostgreSQL", "AWS", "GitHub Actions"]
+    },
+    {
+      "id": "meridian-fintech",
+      "company": "Meridian Digital Finance",
+      "companyUrl": "https://example.com/meridian",
+      "role": {
+        "en": "Senior Full-Stack Engineer",
+        "es": "Ingeniero Senior Full-Stack"
+      },
+      "location": {
+        "en": "Hybrid · Guadalajara, MX",
+        "es": "Híbrido · Guadalajara, MX"
+      },
+      "startDate": "2020-06",
+      "endDate": "2023-02",
+      "summary": {
+        "en": "Owned core onboarding workflows, API integrations, and observability for a B2B payments platform.",
+        "es": "Responsable de flujos clave de onboarding, integraciones API y observabilidad para una plataforma de pagos B2B."
+      },
+      "highlights": {
+        "en": [
+          "Architected an idempotent webhook ingestion service handling 1.2M+ monthly financial events with 99.98% delivery reliability.",
+          "Rebuilt the merchant verification flow with accessible, mobile-first forms, lifting completion rates by 19%.",
+          "Mentored 4 mid-level engineers on TypeScript testing strategy, API design, and incident response."
+        ],
+        "es": [
+          "Diseñé un servicio idempotente de recepción de webhooks procesando más de 1.2M de eventos financieros mensuales con 99.98% de confiabilidad.",
+          "Reconstruí el flujo de verificación de comercios con formularios accesibles mobile-first, aumentando la tasa de finalización en un 19%.",
+          "Acompañé a 4 ingenieros en estrategias de pruebas con TypeScript, diseño de APIs y respuesta a incidentes."
+        ]
+      },
+      "technologies": ["TypeScript", "Next.js", "Node.js", "GraphQL", "Docker", "Redis", "PostgreSQL"]
+    },
+    {
+      "id": "atelier-labs",
+      "company": "Atelier Software Labs",
+      "companyUrl": "https://example.com/atelier",
+      "role": {
+        "en": "Software Engineer",
+        "es": "Ingeniero de Software"
+      },
+      "location": {
+        "en": "On-site · Mexico City, MX",
+        "es": "Presencial · Ciudad de México, MX"
+      },
+      "startDate": "2018-08",
+      "endDate": "2020-05",
+      "summary": {
+        "en": "Delivered custom web applications, internal dashboards, and data pipelines for logistics and retail clients.",
+        "es": "Desarrollo de aplicaciones web a medida, tableros internos y pipelines de datos para clientes de logística y retail."
+      },
+      "highlights": {
+        "en": [
+          "Built a real-time warehouse inventory tracker that synchronized barcode scans across 12 distribution centers.",
+          "Automated nightly reporting exports from PostgreSQL to client SFTP and cloud storage buckets, eliminating 15 hours/week of manual work."
+        ],
+        "es": [
+          "Construí un sistema de seguimiento de inventario en tiempo real sincronizando lecturas de códigos en 12 centros de distribución.",
+          "Automaticé reportes nocturnos desde PostgreSQL hacia almacenamiento en la nube, eliminando 15 horas semanales de trabajo manual."
+        ]
+      },
+      "technologies": ["JavaScript", "Python", "React", "FastAPI", "PostgreSQL", "Linux"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technological Institute of Engineering",
+      "degree": {
+        "en": "B.S. in Computer Systems Engineering",
+        "es": "Ingeniería en Sistemas Computacionales"
+      },
+      "startYear": "2014",
+      "endYear": "2018",
+      "location": {
+        "en": "Mexico",
+        "es": "México"
+      },
+      "details": {
+        "en": "Focus on distributed systems, software architecture, and database design.",
+        "es": "Enfoque en sistemas distribuidos, arquitectura de software y diseño de bases de datos."
+      }
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect – Associate",
+      "issuer": "Amazon Web Services",
+      "year": "2024",
+      "url": "https://aws.amazon.com/certification/"
+    },
+    {
+      "name": "Professional Scrum Developer I",
+      "issuer": "Scrum.org",
+      "year": "2022"
+    }
+  ],
+  "languages": [
+    {
+      "name": {
+        "en": "Spanish",
+        "es": "Español"
+      },
+      "level": {
+        "en": "Native",
+        "es": "Nativo"
+      }
+    },
+    {
+      "name": {
+        "en": "English",
+        "es": "Inglés"
+      },
+      "level": {
+        "en": "Full Professional Proficiency (C1)",
+        "es": "Competencia profesional completa (C1)"
+      }
+    }
+  ]
+}

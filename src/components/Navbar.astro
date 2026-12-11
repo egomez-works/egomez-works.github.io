@@ -1,0 +1,180 @@
+---
+import { profile, ui } from '../lib/data';
+import { getAlternatePath, localizeRoute, t } from '../lib/i18n';
+import type { Locale } from '../types/portfolio';
+
+interface Props {
+  locale: Locale;
+  currentRoute: string;
+}
+
+const { locale, currentRoute } = Astro.props;
+const alternateHref = getAlternatePath(Astro.url.pathname, locale);
+
+const navItems = [
+  { key: '/', label: t(ui.nav.home, locale), href: localizeRoute('/', locale) },
+  { key: '/cv', label: t(ui.nav.cv, locale), href: localizeRoute('/cv', locale) },
+  { key: '/projects', label: t(ui.nav.projects, locale), href: localizeRoute('/projects', locale) },
+  { key: '/contact', label: t(ui.nav.contact, locale), href: localizeRoute('/contact', locale) },
+];
+---
+
+<header class="sticky top-0 z-30 border-b border-border bg-surface-elevated backdrop-blur-md">
+  <div class="mx-auto flex h-16 max-w-4xl items-center justify-between px-5 sm:px-8">
+    <a
+      href={localizeRoute('/', locale)}
+      class="group inline-flex items-center gap-2.5 text-sm font-semibold tracking-tight text-text transition-colors hover:text-accent"
+    >
+      <span
+        class="inline-flex h-7 w-7 items-center justify-center rounded-md border border-border-strong bg-surface font-mono text-xs font-semibold text-accent transition-colors group-hover:border-accent"
+      >
+        EG
+      </span>
+      <span>{profile.name}</span>
+    </a>
+
+    <nav class="hidden items-center gap-1 md:flex" aria-label="Main navigation">
+      {
+        navItems.map((item) => {
+          const isActive = currentRoute === item.key;
+          return (
+            <a
+              href={item.href}
+              aria-current={isActive ? 'page' : undefined}
+              class:list={[
+                'rounded-md px-3 py-1.5 text-sm font-medium transition-colors',
+                isActive
+                  ? 'bg-accent-soft text-accent'
+                  : 'text-text-muted hover:bg-bg-subtle hover:text-text',
+              ]}
+            >
+              {item.label}
+            </a>
+          );
+        })
+      }
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <a
+        href={alternateHref}
+        hreflang={locale === 'en' ? 'es' : 'en'}
+        class="inline-flex h-8 items-center justify-center rounded-md border border-border bg-surface px-2.5 font-mono text-xs font-medium text-text-muted transition-colors hover:border-border-strong hover:text-text"
+        title={locale === 'en' ? 'Cambiar a Español' : 'Switch to English'}
+      >
+        {t(ui.nav.languageToggle, locale)}
+      </a>
+
+      <button
+        type="button"
+        id="theme-toggle-btn"
+        aria-label={t(ui.nav.themeToggle, locale)}
+        title={t(ui.nav.themeToggle, locale)}
+        class="inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-md border border-border bg-surface text-text-muted transition-colors hover:border-border-strong hover:text-text"
+      >
+        <!-- Sun icon (shown in dark mode) -->
+        <svg
+          class="theme-icon-sun h-4 w-4"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2"></path>
+          <path d="M12 20v2"></path>
+          <path d="m4.93 4.93 1.41 1.41"></path>
+          <path d="m17.66 17.66 1.41 1.41"></path>
+          <path d="M2 12h2"></path>
+          <path d="M20 12h2"></path>
+          <path d="m6.34 17.66-1.41 1.41"></path>
+          <path d="m19.07 4.93-1.41 1.41"></path>
+        </svg>
+        <!-- Moon icon (shown in light mode) -->
+        <svg
+          class="theme-icon-moon h-4 w-4"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+        </svg>
+      </button>
+
+      <button
+        type="button"
+        id="mobile-menu-btn"
+        aria-expanded="false"
+        aria-controls="mobile-nav-panel"
+        aria-label={t(ui.nav.menuLabel, locale)}
+        class="inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-md border border-border bg-surface text-text-muted transition-colors hover:border-border-strong hover:text-text md:hidden"
+      >
+        <svg
+          class="h-4 w-4"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <line x1="4" x2="20" y1="6" y2="6"></line>
+          <line x1="4" x2="20" y1="12" y2="12"></line>
+          <line x1="4" x2="20" y1="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobile-nav-panel" class="hidden border-t border-border bg-surface px-5 py-3 md:hidden">
+    <nav class="flex flex-col gap-1" aria-label="Mobile navigation">
+      {
+        navItems.map((item) => {
+          const isActive = currentRoute === item.key;
+          return (
+            <a
+              href={item.href}
+              aria-current={isActive ? 'page' : undefined}
+              class:list={[
+                'rounded-md px-3 py-2 text-sm font-medium transition-colors',
+                isActive
+                  ? 'bg-accent-soft text-accent'
+                  : 'text-text-muted hover:bg-bg-subtle hover:text-text',
+              ]}
+            >
+              {item.label}
+            </a>
+          );
+        })
+      }
+    </nav>
+  </div>
+</header>
+
+<script is:inline>
+  (function () {
+    var themeBtn = document.getElementById('theme-toggle-btn');
+    if (themeBtn && window.__portfolioTheme) {
+      themeBtn.addEventListener('click', function () {
+        window.__portfolioTheme.toggleTheme();
+      });
+    }
+
+    var menuBtn = document.getElementById('mobile-menu-btn');
+    var mobilePanel = document.getElementById('mobile-nav-panel');
+    if (menuBtn && mobilePanel) {
+      menuBtn.addEventListener('click', function () {
+        var isHidden = mobilePanel.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+    }
+  })();
+</script>
