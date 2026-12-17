@@ -1,25 +1,25 @@
-# E. Gomez — Senior Full-Stack & AI Systems Engineer
+# Eduardo Gomez — Controls & Industrial AI Systems Engineer
 
-> Software engineer with 7+ years of experience designing fast, maintainable web applications, scalable backend APIs, and production-grade automation pipelines. Focused on clear architecture, measurable business impact, and software that serves both humans and automated agents cleanly.
+> Controls Engineer with an MBA in Project Management and 9+ years of experience architecting large-scale industrial automation, SCADA (Ignition Perspective), and smart building systems. Specialized in bridging OT and IT through full-stack software development (Python, C#, C++, SQL), predictive maintenance modeling, and applied AI to maximize operational uptime and measurable ROI.
 
 ## Quick Facts
 
-- Name: E. Gomez
-- Role: Senior Full-Stack & AI Systems Engineer (Ingeniero Senior Full-Stack y de Sistemas de IA)
-- Location: Remote · Americas (UTC-7)
-- Availability: Open to senior engineering roles & advisory
-- Current Position: Staff Software Engineer at Northstar Cloud Systems (Mar 2023 – Present)
-- Languages: Spanish (Native), English (Full Professional Proficiency (C1))
-- Email: hello@egomez-works.example
+- Name: Eduardo Gomez
+- Role: Controls & Industrial AI Systems Engineer (Ingeniero de Control y Sistemas de IA Industrial)
+- Location: Colorado, USA · Americas (UTC-7)
+- Availability: Open to engineering leadership, industrial AI & advisory
+- Current Position: Controls Engineer at Shamrock Foods Company (Jun 2024 – Present)
+- Languages: Spanish (Native), English (Advanced / Full Professional), German (Basic), Portuguese (Basic)
+- Email: e.gomez.w@gmail.com
 - GitHub: https://github.com/egomez-works
-- LinkedIn: https://linkedin.com/in/egomez-works
+- LinkedIn: https://www.linkedin.com/in/eduardo-gomez-waldo/
 
 ## Core Skills
 
-- Languages: TypeScript, JavaScript (ES2024), Python, SQL, HTML5 / CSS3
-- Frontend & Web Platforms: Astro, React, Next.js, Tailwind CSS, Design Systems, Web Accessibility (WCAG)
-- Backend, Data & Cloud: Node.js, FastAPI, PostgreSQL, Redis, Docker, AWS, GitHub Actions
-- AI Engineering & Automation: Structured LLM Workflows, RAG & Retrieval, Prompt Evaluation, llms.txt / Agent-Ready Docs, CLI Automation
+- Industrial Automation & OT: Ignition Perspective (v8.3), Studio 5000 (PLCs), SCADA & HMI Architecture, Niagara Framework (N4), Honeywell INNCOM, Motors, Drives & Sensors, WMS / WES Integration
+- Software, Databases & Scripting: Python, C# / C++ / C, Java, SQL Server / MariaDB / MySQL, PostgreSQL / MongoDB / SQLite, RESTful APIs / JSON / XML, Bash / PowerShell / Git, Linux & Windows
+- Industrial AI & Predictive Maintenance: Predictive Maintenance (PdM), R (Statistical & Matrix Analysis), Cosine Similarity & Euclidean Distance, Quadratic Failure Modeling, Microsoft Copilot Studio, Autonomous Drone Auditing
+- Project Management & Delivery: SCRUM & Agile, Risk & Time Analysis, DOO Validation & Commissioning, Stakeholder Management, Executive Reporting & Documentation, Cross-Functional Technical Training
 
 ## Machine-Readable CV Exports
 
@@ -37,6 +37,6 @@
 
 ## Featured Projects
 
+- Predictive Maintenance & Motor Telemetry Modeling (2025): High-dimensional mathematical modeling for industrial conveyor motors combining Quadratic Roots failure forecasting with R-based Euclidean Distance and Cosine Similarity analytics. Stack: R, Python, SQL / MariaDB, Ignition Perspective, PLC Telemetry.
+- Full-Stack Ignition SCADA & Embedded AI Assistants (2025): Unified industrial diagnostic platform built in Ignition Perspective (v8.3) integrating Studio 5000 PLCs, SQL/MariaDB, REST APIs, and Microsoft Copilot Studio agents for mobile and tablet operators. Stack: Ignition Perspective, Studio 5000, Copilot Studio, REST APIs, SQL.
 - Dual-Audience Portfolio & CV Engine (2026): Single-source JSON portfolio compiled with Astro and Tailwind CSS into bilingual web pages, clean Markdown CVs, and an llms.txt index with seasonal theming. Stack: Astro, Tailwind CSS, TypeScript, Node.js, GitHub Actions.
-- PromptBench — Regression Testing for LLM Pipelines (2025): Lightweight CLI and reporting dashboard that runs deterministic rubric checks against structured JSON outputs before deploying prompt or model updates. Stack: TypeScript, Python, JSON Schema, GitHub Actions.
-- LedgerSync — Idempotent Webhook Relay (2024): Fault-tolerant event ingestion service with exponential backoff, signature verification, dead-letter inspection, and replay controls. Stack: Node.js, PostgreSQL, Redis, Docker, OpenTelemetry.

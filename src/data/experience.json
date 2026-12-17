@@ -197,7 +197,13 @@
       }
     }
   ],
-  "certifications": [],
+  "certifications": [
+    {
+      "name": "Scissor Lift Operator Certification (Standard MEWP)",
+      "issuer": "Certified Industrial Equipment Training",
+      "year": ""
+    }
+  ],
   "languages": [
     {
       "name": {

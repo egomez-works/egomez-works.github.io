@@ -1,57 +1,83 @@
-# E. Gomez — Ingeniero Senior Full-Stack y de Sistemas de IA
+# Eduardo Gomez — Ingeniero de Control y Sistemas de IA Industrial
 
-> Construyendo plataformas web resilientes, herramientas para desarrolladores y flujos pragmáticos asistidos por IA.
+> Conectando automatización industrial, arquitectura SCADA e IA aplicada para construir operaciones confiables y basadas en datos.
 
-- **Ubicación:** Remoto · América (UTC-7)
-- **Disponibilidad:** Disponible para roles senior y consultoría
-- **Correo:** hello@egomez-works.example
+- **Ubicación:** Colorado, EE. UU. · América (UTC-7)
+- **Disponibilidad:** Abierto a liderazgo técnico, IA industrial y consultoría
+- **Correo:** e.gomez.w@gmail.com
 - **Sitio web:** https://egomez-works.github.io
 - **GitHub:** https://github.com/egomez-works
-- **LinkedIn:** https://linkedin.com/in/egomez-works
+- **LinkedIn:** https://www.linkedin.com/in/eduardo-gomez-waldo/
 
 ## Resumen Ejecutivo
 
-Ingeniero de software con más de 7 años de experiencia diseñando aplicaciones web rápidas y mantenibles, APIs backend escalables y pipelines de automatización en producción. Enfocado en arquitectura clara, impacto medible y software diseñado tanto para humanos como para agentes automatizados.
+Ingeniero de Control con MBA en Gestión de Proyectos y más de 9 años de experiencia diseñando sistemas de automatización industrial a gran escala, SCADA (Ignition Perspective) y edificios inteligentes. Especializado en integrar OT e IT mediante desarrollo full-stack (Python, C#, C++, SQL), modelado de mantenimiento predictivo e IA aplicada para maximizar la disponibilidad operativa y el retorno de inversión.
 
 ## Habilidades Clave
 
-- **Lenguajes:** TypeScript, JavaScript (ES2024), Python, SQL, HTML5 / CSS3
-- **Frontend y Plataformas Web:** Astro, React, Next.js, Tailwind CSS, Design Systems, Web Accessibility (WCAG)
-- **Backend, Datos y Cloud:** Node.js, FastAPI, PostgreSQL, Redis, Docker, AWS, GitHub Actions
-- **Ingeniería de IA y Automatización:** Structured LLM Workflows, RAG & Retrieval, Prompt Evaluation, llms.txt / Agent-Ready Docs, CLI Automation
+- **Automatización Industrial y OT:** Ignition Perspective (v8.3), Studio 5000 (PLCs), SCADA & HMI Architecture, Niagara Framework (N4), Honeywell INNCOM, Motors, Drives & Sensors, WMS / WES Integration
+- **Software, Bases de Datos y Scripting:** Python, C# / C++ / C, Java, SQL Server / MariaDB / MySQL, PostgreSQL / MongoDB / SQLite, RESTful APIs / JSON / XML, Bash / PowerShell / Git, Linux & Windows
+- **IA Industrial y Mantenimiento Predictivo:** Predictive Maintenance (PdM), R (Statistical & Matrix Analysis), Cosine Similarity & Euclidean Distance, Quadratic Failure Modeling, Microsoft Copilot Studio, Autonomous Drone Auditing
+- **Gestión de Proyectos y Liderazgo:** SCRUM & Agile, Risk & Time Analysis, DOO Validation & Commissioning, Stakeholder Management, Executive Reporting & Documentation, Cross-Functional Technical Training
 
 ## Experiencia Profesional
 
-### Ingeniero de Software Staff — [Northstar Cloud Systems](https://example.com/northstar)
-*Mar 2023 – Presente | Remoto*
+### Ingeniero de Control — [Shamrock Foods Company](https://www.shamrockfoods.com)
+*Jun 2024 – Presente | Colorado, EE. UU.*
 
-Liderando la arquitectura de plataforma web, ingeniería del sistema de diseño y herramientas internas de automatización con IA para tres equipos de producto.
+Arquitectura y gestión del ciclo de vida de sistemas transportadores industriales a gran escala, plataformas SCADA en Ignition Perspective, modelos de mantenimiento predictivo y herramientas de IA aplicada para centros de distribución.
 
-- Migré portales de analítica orientados al cliente a una arquitectura estática con islas, reduciendo el Largest Contentful Paint p75 en un 44%.
-- Diseñé un marco estructurado de evaluación para triaje de soporte asistido por LLM, reduciendo el tiempo de asignación manual en un 38%.
-- Implementé entornos de vista previa en CI/CD y validaciones automáticas de contrato utilizadas diariamente por 18 ingenieros.
-- **Tecnologías:** TypeScript, Astro, React, Node.js, PostgreSQL, AWS, GitHub Actions
+- Diseñé entornos SCADA full-stack en Ignition Perspective (v8.3) integrando SQL/MariaDB, tags de PLC (Studio 5000) y APIs RESTful en interfaces de diagnóstico responsivas para móviles y tablets.
+- Desarrollé un modelo de mantenimiento predictivo basado en raíces cuadráticas que pronosticó fallas de equipo dentro de una ventana de 5 horas, incrementando el MTBF y evitando paros costosos.
+- Implementé análisis estadístico matricial en R (Distancia Euclidiana y Similitud del Coseno) para monitorear la salud de motores sobre millones de puntos de telemetría.
+- Integré agentes de IA con Microsoft Copilot Studio directamente en vistas SCADA para diagnóstico inmediato e impulsé auditorías con drones autónomos para mitigación proactiva de riesgos.
+- **Tecnologías:** Ignition Perspective, Studio 5000, Python, R, SQL / MariaDB, REST APIs, Copilot Studio, Bash / PowerShell
 
-### Ingeniero Senior Full-Stack — [Meridian Digital Finance](https://example.com/meridian)
-*Jun 2020 – Feb 2023 | Híbrido · Guadalajara, MX*
+### Ingeniero de Aplicaciones Avanzado — [Honeywell Intelligrated](https://automation.honeywell.com)
+*Ene 2024 – May 2024 | EE. UU. / América*
 
-Responsable de flujos clave de onboarding, integraciones API y observabilidad para una plataforma de pagos B2B.
+Promovido a liderazgo técnico Nivel 3 a cargo de ingeniería de control full-stack, comunicación con clientes corporativos y despliegue de sistemas de ejecución de almacén (WES) a medida.
 
-- Diseñé un servicio idempotente de recepción de webhooks procesando más de 1.2M de eventos financieros mensuales con 99.98% de confiabilidad.
-- Reconstruí el flujo de verificación de comercios con formularios accesibles mobile-first, aumentando la tasa de finalización en un 19%.
-- Acompañé a 4 ingenieros en estrategias de pruebas con TypeScript, diseño de APIs y respuesta a incidentes.
-- **Tecnologías:** TypeScript, Next.js, Node.js, GraphQL, Docker, Redis, PostgreSQL
+- Fungí como autoridad técnica principal para equipos multidisciplinarios y clientes corporativos durante contingencias críticas y validaciones contractuales.
+- Lideré la validación y despliegue de soluciones WES personalizadas, asegurando un 100% de alineación arquitectónica con las Descripciones de Operación (DOO) y estándares de calidad.
+- Dirigí la estrategia de transferencia de conocimiento mediante documentación técnica avanzada y capacitación desde ingenieros Nivel 1 hasta Gerentes Senior de Operaciones.
+- **Tecnologías:** C#, C++, SQL Server, WES / WMS, Controls Architecture, Technical Leadership
 
-### Ingeniero de Software — [Atelier Software Labs](https://example.com/atelier)
-*Ago 2018 – May 2020 | Presencial · Ciudad de México, MX*
+### Ingeniero de Aplicaciones II — [Honeywell Intelligrated](https://automation.honeywell.com)
+*Jun 2021 – Dic 2023 | Estados Unidos*
 
-Desarrollo de aplicaciones web a medida, tableros internos y pipelines de datos para clientes de logística y retail.
+Líder técnico para despliegues complejos de manejo de materiales y automatización de almacenes en Estados Unidos, combinando software de control full-stack con puesta en marcha en sitio.
 
-- Construí un sistema de seguimiento de inventario en tiempo real sincronizando lecturas de códigos en 12 centros de distribución.
-- Automaticé reportes nocturnos desde PostgreSQL hacia almacenamiento en la nube, eliminando 15 horas semanales de trabajo manual.
-- **Tecnologías:** JavaScript, Python, React, FastAPI, PostgreSQL, Linux
+- Desarrollé lógica de control para transportadores en C# y C++ junto con bases de datos SQL, protocolos de mensajería WMS-WES y vistas HMI de telemetría y alarmas a medida.
+- Dirigí equipos multidisciplinarios en sitio (mecánica, eléctrica y gestión de proyectos) como Controls Lead para calibrar clasificadores y cumplir métricas contractuales de throughput.
+- Ejecuté auditorías electromecánicas cruzando cableado físico contra mapas lógicos de I/O para aislar fallas de tierra y brindé soporte crítico Nivel 2.
+- **Tecnologías:** C#, C++, SQL Server, HMI Design, WMS / WES, Electromechanical Commissioning
+
+### Ingeniero de Aplicaciones I — [Honeywell Building Technologies](https://buildings.honeywell.com)
+*Sep 2017 – Jun 2021 | México*
+
+Especialista técnico en automatización de edificios inteligentes, gestión energética para hotelería de lujo (INNCOM) y confiabilidad mecánica en sitios comerciales e industriales.
+
+- Diseñé y configuré arquitecturas integrales de iluminación y HVAC con Honeywell INNCOM para clientes de hotelería de lujo como Hilton y Palace Resorts.
+- Lideré un análisis de interferencia electromagnética (EMI) que identificó ruido de radiofrecuencia como causa raíz de fallas sistémicas, corrigiendo la infraestructura de tierras y comunicaciones.
+- Desarrollé Program Blocks en Java dentro de Niagara Framework para portafolios comerciales (Home Depot, FUNO) e implementé mantenimiento predictivo en chillers York y Carrier.
+- **Tecnologías:** Niagara Framework, Java, Honeywell INNCOM, HVAC / Lighting Control, EMI Analysis, Predictive Maintenance
 
 ## Proyectos Destacados
+
+### Mantenimiento Predictivo y Modelado de Telemetría de Motores (2025)
+
+Modelado matemático de alta dimensión para motores transportadores industriales combinando pronóstico de fallas por raíces cuadráticas con análisis en R mediante Distancia Euclidiana y Similitud del Coseno.
+
+- **Impacto:** Pronosticó fallas de equipo dentro de una ventana de 5 horas y habilitó el monitoreo continuo de millones de puntos de telemetría, incrementando el MTBF y reduciendo paros no programados.
+- **Tecnologías:** R, Python, SQL / MariaDB, Ignition Perspective, PLC Telemetry
+
+### SCADA Full-Stack en Ignition y Asistentes de IA Embebidos (2025)
+
+Plataforma unificada de diagnóstico industrial en Ignition Perspective (v8.3) integrando PLCs Studio 5000, SQL/MariaDB, APIs REST y agentes de Microsoft Copilot Studio para operadores en móvil y tablet.
+
+- **Impacto:** Habilitó diagnóstico inmediato asistido por IA y consulta de documentación técnica directamente dentro de las vistas SCADA en operación.
+- **Tecnologías:** Ignition Perspective, Studio 5000, Copilot Studio, REST APIs, SQL
 
 ### Motor de Portafolio y CV para Humanos y Agentes (2026)
 
@@ -61,44 +87,35 @@ Portafolio basado en JSON como única fuente de verdad, compilado con Astro y Ta
 - **Tecnologías:** Astro, Tailwind CSS, TypeScript, Node.js, GitHub Actions
 - **Links:** [Demo](https://egomez-works.github.io) · [Código](https://github.com/egomez-works/egomez-works.github.io)
 
-### PromptBench — Pruebas de Regresión para Pipelines LLM (2025)
+### Automatización de Edificios, Lógica Niagara y Corrección EMI (2021)
 
-CLI ligero y tablero de reportes que ejecuta validaciones deterministas sobre salidas JSON estructuradas antes de desplegar cambios de prompts o modelos.
+Sistemas integrales INNCOM para hotelería, Program Blocks en Java dentro de Niagara Framework y diagnóstico especializado de interferencia electromagnética (EMI) en sitios comerciales y hoteleros.
 
-- **Impacto:** Redujo en un 80% las regresiones de esquema en producción y acortó los ciclos de revisión de días a minutos.
-- **Tecnologías:** TypeScript, Python, JSON Schema, GitHub Actions
-- **Links:** [Código](https://github.com/egomez-works)
-
-### LedgerSync — Relay Idempotente de Webhooks (2024)
-
-Servicio tolerante a fallos para recepción de eventos con reintentos exponenciales, verificación de firmas, inspección de cola de errores y reejecución controlada.
-
-- **Impacto:** Mantuvo un SLA de entrega del 99.98% durante picos de tráfico con trazabilidad completa para operaciones financieras.
-- **Tecnologías:** Node.js, PostgreSQL, Redis, Docker, OpenTelemetry
-- **Links:** [Código](https://github.com/egomez-works)
-
-### ChromaTokens — Generador CSS Multi-Tema Accesible (2023)
-
-Utilidad que valida pares de contraste WCAG AA en matrices claro/oscuro y genera variables CSS limpias.
-
-- **Impacto:** Adoptado en 4 productos web internos para estandarizar temas accesibles sin dependencias en tiempo de ejecución.
-- **Tecnologías:** TypeScript, CSS Variables, WCAG, Vite
-- **Links:** [Código](https://github.com/egomez-works)
+- **Impacto:** Resolvió fallas sistémicas por interferencia de radiofrecuencia y redujo el consumo energético operativo en instalaciones de Hilton, Palace Resorts, Home Depot y FUNO.
+- **Tecnologías:** Niagara Framework, Java, Honeywell INNCOM, HVAC, EMI Analysis
 
 ## Educación
 
-- **Ingeniería en Sistemas Computacionales**, Technological Institute of Engineering (2014–2018, México)
-  - Enfoque en sistemas distribuidos, arquitectura de software y diseño de bases de datos.
+- **MBA — Maestría en Gestión de Proyectos**, Universidad del Valle de México (UVM) (2021–2023, México)
+  - Enfoque en SCRUM, metodologías ágiles, análisis de riesgos y tiempos, optimización de recursos y gestión de stakeholders. Cédula Profesional vigente.
+- **Ingeniería en Comunicaciones y Electrónica**, Escuela Superior de Ingeniería Mecánica y Eléctrica (ESIME, IPN) (2006–2011, Ciudad de México, MX)
+  - Fundamentos en electrónica, sistemas de control, protocolos de comunicación e ingeniería de software. Cédula Profesional vigente.
 
 ## Certificaciones
 
-- [AWS Certified Solutions Architect – Associate](https://aws.amazon.com/certification/) — Amazon Web Services (2024)
-- Professional Scrum Developer I — Scrum.org (2022)
+- Scissor Lift Operator Certification (Standard MEWP) — Certified Industrial Equipment Training
+
+## Operaciones en Campo y Equipamiento Práctico
+
+- **Configuración de Variadores Allen-Bradley PowerFlex 525 (VFD):** Puesta en marcha y ajuste de parámetros en variadores de frecuencia PowerFlex 525, incluyendo configuración de IP estática y red, referencias de velocidad, rampas de aceleración y desaceleración, y diagnóstico operativo.
+- **Operación de Scissor Lift (Certificado):** Operador certificado de plataformas elevadoras tipo tijera (Scissor Lift estándar) para trabajos industriales en altura, puesta en marcha de transportadores elevados y mantenimiento de sensores/escáneres.
 
 ## Idiomas
 
 - **Español:** Nativo
-- **Inglés:** Competencia profesional completa (C1)
+- **Inglés:** Avanzado / Profesional completo
+- **Alemán:** Básico
+- **Portugués:** Básico
 
 ---
 *Generado automáticamente desde archivos JSON estructurados. Canonical index: https://egomez-works.github.io/llms.txt*

@@ -64,7 +64,7 @@ export interface EducationEntry {
 export interface CertificationEntry {
   name: string;
   issuer: string;
-  year: string;
+  year?: string;
   url?: string;
 }
 
@@ -87,8 +87,15 @@ export interface SkillCategory {
   items: string[];
 }
 
+export interface FieldSkill {
+  id: string;
+  title: LocalizedText;
+  details: LocalizedText;
+}
+
 export interface SkillsData {
   categories: SkillCategory[];
+  fieldSkills?: FieldSkill[];
 }
 
 export interface ProjectItem {
@@ -143,6 +150,8 @@ export interface UiData {
     certificationsTitle: LocalizedText;
     languagesTitle: LocalizedText;
     present: LocalizedText;
+    fieldSkillsTitle: LocalizedText;
+    fieldSkillsSubtitle: LocalizedText;
   };
   projects: {
     title: LocalizedText;

@@ -144,7 +144,9 @@ const secondaryMdLabel = locale === 'es' ? 'cv-en.md' : 'cv-es.md';
                     )}
                     <p class="text-xs text-text-muted">{cert.issuer}</p>
                   </div>
-                  <span class="shrink-0 font-mono text-xs text-text-muted">{cert.year}</span>
+                  {cert.year && (
+                    <span class="shrink-0 font-mono text-xs text-text-muted">{cert.year}</span>
+                  )}
                 </li>
               ))
             }
@@ -168,6 +170,32 @@ const secondaryMdLabel = locale === 'es' ? 'cv-en.md' : 'cv-es.md';
         </div>
       </div>
     </section>
+
+    <!-- Field Operations & Hands-On Equipment (CV only) -->
+    {
+      skills.fieldSkills && skills.fieldSkills.length > 0 && (
+        <section class="space-y-4">
+          <div class="space-y-1">
+            <h2 class="text-lg font-semibold tracking-tight text-text">
+              {t(ui.cv.fieldSkillsTitle, locale)}
+            </h2>
+            <p class="text-xs leading-relaxed text-text-muted">
+              {t(ui.cv.fieldSkillsSubtitle, locale)}
+            </p>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            {skills.fieldSkills.map((item) => (
+              <article class="rounded-xl border border-border bg-surface p-5">
+                <h3 class="text-sm font-semibold text-text">{t(item.title, locale)}</h3>
+                <p class="mt-2 text-xs leading-relaxed text-text-muted">
+                  {t(item.details, locale)}
+                </p>
+              </article>
+            ))}
+          </div>
+        </section>
+      )
+    }
   </div>
 </BaseLayout>
 

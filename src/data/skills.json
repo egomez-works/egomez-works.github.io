@@ -63,5 +63,29 @@
         "Cross-Functional Technical Training"
       ]
     }
+  ],
+  "fieldSkills": [
+    {
+      "id": "vfd-powerflex-525",
+      "title": {
+        "en": "Allen-Bradley PowerFlex 525 VFD Configuration",
+        "es": "Configuración de Variadores Allen-Bradley PowerFlex 525 (VFD)"
+      },
+      "details": {
+        "en": "Hands-on commissioning and parameter tuning of PowerFlex 525 variable frequency drives, including static IP / network configuration, speed references, acceleration and deceleration ramps, and operational drive diagnostics.",
+        "es": "Puesta en marcha y ajuste de parámetros en variadores de frecuencia PowerFlex 525, incluyendo configuración de IP estática y red, referencias de velocidad, rampas de aceleración y desaceleración, y diagnóstico operativo."
+      }
+    },
+    {
+      "id": "scissor-lift-operation",
+      "title": {
+        "en": "Scissor Lift Operation (Certified)",
+        "es": "Operación de Scissor Lift (Certificado)"
+      },
+      "details": {
+        "en": "Certified operator of standard scissor lifts (MEWP) for safe elevated industrial work, overhead conveyor commissioning, and sensor/scanner maintenance.",
+        "es": "Operador certificado de plataformas elevadoras tipo tijera (Scissor Lift estándar) para trabajos industriales en altura, puesta en marcha de transportadores elevados y mantenimiento de sensores/escáneres."
+      }
+    }
   ]
 }

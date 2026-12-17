@@ -21,6 +21,7 @@ const HEADINGS = {
     projects: 'Selected Projects',
     education: 'Education',
     certifications: 'Certifications',
+    fieldSkills: 'Field Operations & Hands-On Equipment',
     languages: 'Languages',
     contact: 'Contact & Links',
     present: 'Present',
@@ -43,6 +44,7 @@ const HEADINGS = {
     projects: 'Proyectos Destacados',
     education: 'Educación',
     certifications: 'Certificaciones',
+    fieldSkills: 'Operaciones en Campo y Equipamiento Práctico',
     languages: 'Idiomas',
     contact: 'Contacto y Enlaces',
     present: 'Presente',
@@ -177,7 +179,17 @@ function buildCvMarkdown(locale, { profile, experience, skills, projects }) {
     lines.push('');
     for (const cert of experience.certifications) {
       const label = cert.url ? `[${cert.name}](${cert.url})` : cert.name;
-      lines.push(`- ${label} — ${cert.issuer} (${cert.year})`);
+      const yearSuffix = cert.year && cert.year.trim().length > 0 ? ` (${cert.year.trim()})` : '';
+      lines.push(`- ${label} — ${cert.issuer}${yearSuffix}`);
+    }
+    lines.push('');
+  }
+
+  if (skills.fieldSkills?.length) {
+    lines.push(`## ${h.fieldSkills}`);
+    lines.push('');
+    for (const item of skills.fieldSkills) {
+      lines.push(`- **${t(item.title, locale)}:** ${t(item.details, locale)}`);
     }
     lines.push('');
   }

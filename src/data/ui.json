@@ -107,6 +107,14 @@
     "present": {
       "en": "Present",
       "es": "Presente"
+    },
+    "fieldSkillsTitle": {
+      "en": "Field Operations & Hands-On Equipment",
+      "es": "Operaciones en Campo y Equipamiento Práctico"
+    },
+    "fieldSkillsSubtitle": {
+      "en": "Additional practical capabilities and certified field equipment experience.",
+      "es": "Habilidades prácticas adicionales y experiencia certificada con equipo en campo."
     }
   },
   "projects": {
